@@ -1,0 +1,10 @@
+* Dec 11, 2018 fix deleted courses
+* Nov 25, 2018 version update 3.6
+* Sep  2, 2018 depricated behat step
+* Aug 19, 2018 version update
+* Jun 24, 2018 going stable
+* May  2, 2018 release candidate
+* Mar  1, 2018 version update 3.2
+* Dec 22, 2017 coveralls and copyr
+* Dec 21, 2017 going beta
+* Dec 12, 2017 First commit
