@@ -1,3 +1,4 @@
+* Feb 23, 2019 version update - fix enrolment duration (issue #6)
 * Dec 11, 2018 fix deleted courses
 * Nov 25, 2018 version update 3.6
 * Sep  2, 2018 depricated behat step
@@ -5,6 +6,6 @@
 * Jun 24, 2018 going stable
 * May  2, 2018 release candidate
 * Mar  1, 2018 version update 3.2
-* Dec 22, 2017 coveralls and copyr
+* Dec 22, 2017 coveralls and copyright
 * Dec 21, 2017 going beta
 * Dec 12, 2017 First commit
