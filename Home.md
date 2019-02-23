@@ -3,16 +3,16 @@ With this plugin it is possible to create a chain of courses. After completion o
 
 ## Documentation
 
-As a teacher go to the course in which students will be enrolled in the future.  Navigate to Course Administration > Users > Enrollment Methods and add the Course Completed Enrollment method. Fill in the role - duration - start date - end date, and search for the course that needs to be completed.  Save your changes and do an extra check if course completion is enabled and working in the required course.
+As a teacher go to the course in which students will be enrolled in the future.  Navigate to Course Administration > Users > Enrolment Methods and add the Course Completed Enrolment method. Fill in the role - duration - start date - end date, and search for the course that needs to be completed.  Save your changes and do an extra check if course completion is enabled and working in the required course.
 
 
 ## Sample use
 
-* If you want to enroll users in course2 after they complete course1, you have to add the enrolment method to course2 and choose course1 as the course parameter.
-* If you want to enroll users in course2 and coure3 after they complete course1, you have to add the enrolment method to course2 and course3, with course1 as the course parameter.
-* If you want to enroll users in course3 after they complete course1 OR course2,  you have to add 2 instances to course3, one with course1 as requirement, one with course2 as requirement.
-* If you want to enroll users in course 3 after they complete course1 AND course2,  you can add the enrolment method to course3 and choose course2 as the course parameter. Add in course2 the completion of course1 (course completion - Condition: Completion of other courses) as a course completion requirement.
-* If you want to give a user a new role in a course1, add the enrolment method to course1, choose course1 as the course parameter and pick the new role for the participant.
+* If you want to enrol users in course 2 after they complete course 1, you have to add the enrolment method to course 2 and choose course 1 as the course parameter.
+* If you want to enrol users in course 2 and course 3 after they complete course 1, you have to add the enrolment method to course 2 and course 3, with course 1 as the course parameter.
+* If you want to enrol users in course 3 after they complete course 1 OR course 2,  you have to add 2 instances to course 3, one with course 1 as requirement, one with course 2 as requirement.
+* If you want to enrol users in course 3 after they complete course 1 AND course 2,  you can add the enrolment method to course 3 and choose course 2 as the course parameter. Add in course 2 the completion of course 1 (course completion - Condition: Completion of other courses) as a course completion requirement.
+* If you want to give a user a new role in a course 1, add the enrolment method to course 1, choose course 1 as the course parameter and pick the new role for the participant.
 
 
 ## Installation
