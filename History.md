@@ -1,3 +1,4 @@
+* Apr  5, 2019 version update - fix enrolment expiry (issue #8)
 * Feb 23, 2019 version update - fix enrolment duration (issue #6)
 * Dec 11, 2018 fix deleted courses
 * Nov 25, 2018 version update 3.6
