@@ -1,3 +1,4 @@
+* Jun 25, 2019 version update - add link to completion report (why was user enrolled)
 * Apr  5, 2019 version update - fix enrolment expiry (issue #8)
 * Feb 23, 2019 version update - fix enrolment duration (issue #6)
 * Dec 11, 2018 fix deleted courses
