@@ -1,3 +1,4 @@
+* May  1, 2020 version update - course welcome message
 * Jun 25, 2019 version update - add link to completion report (why was user enrolled)
 * Apr  5, 2019 version update - fix enrolment expiry (issue #8)
 * Feb 23, 2019 version update - fix enrolment duration (issue #6)
