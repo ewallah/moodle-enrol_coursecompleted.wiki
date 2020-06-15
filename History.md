@@ -1,3 +1,4 @@
+* Jun 15, 2020 version update - maximum learning paths
 * Jun  6, 2020 version update - behat fixes
 * May  1, 2020 version update - course welcome message
 * Jun 25, 2019 version update - add link to completion report (why was user enrolled)
