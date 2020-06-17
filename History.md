@@ -1,3 +1,4 @@
+* Jun 17, 2020 version update - fix messages (issue #15)
 * Jun 15, 2020 version update - maximum learning paths
 * Jun  6, 2020 version update - behat fixes
 * May  1, 2020 version update - course welcome message
