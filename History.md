@@ -1,13 +1,14 @@
+* Aug  6, 2020 version update - user are added to same group (if the group exist)
 * Jun 17, 2020 version update - fix messages (issue #15)
 * Jun 15, 2020 version update - maximum learning paths
-* Jun  6, 2020 version update - behat fixes
+* Jun  6, 2020 version update - Behat fixes
 * May  1, 2020 version update - course welcome message
 * Jun 25, 2019 version update - add link to completion report (why was user enrolled)
 * Apr  5, 2019 version update - fix enrolment expiry (issue #8)
 * Feb 23, 2019 version update - fix enrolment duration (issue #6)
 * Dec 11, 2018 fix deleted courses
 * Nov 25, 2018 version update 3.6
-* Sep  2, 2018 depricated behat step
+* Sep  2, 2018 deprecated Behat step
 * Aug 19, 2018 version update
 * Jun 24, 2018 going stable
 * May  2, 2018 release candidate
