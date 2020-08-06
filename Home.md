@@ -5,6 +5,9 @@ With this plugin it is possible to create a chain of courses. After completion o
 
 As a teacher go to the course in which students will be enrolled in the future.  Navigate to Course Administration > Users > Enrolment Methods and add the Course Completed Enrolment method. Fill in the role - duration - start date - end date, and search for the course that needs to be completed.  Save your changes and do an extra check if course completion is enabled and working in the required course.
 
+## Groups
+
+It is now possible to keep the group of a user over different courses.  When group mode is enabled, a user is enrolled in the course, but also added to the group with the same name. This plugin does not create groups, but in case a group with the same name exists, the user is also added to this group.
 
 ## Sample use
 
