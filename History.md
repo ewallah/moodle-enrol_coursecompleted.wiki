@@ -1,3 +1,4 @@
+* Oct 13, 2020 version update - Session key check
 * Sep 24, 2020 version update - only users who completed can be enrolled
 * Aug  6, 2020 version update - user are added to same group (if the group exist)
 * Jun 17, 2020 version update - fix messages (issue #15)
