@@ -1,3 +1,4 @@
+* May 12, 2021 version update - 3.9+ PHP 8.0
 * Oct 13, 2020 version update - Session key check
 * Sep 24, 2020 version update - only users who completed can be enrolled
 * Aug  6, 2020 version update - user are added to same group (if the group exist)
