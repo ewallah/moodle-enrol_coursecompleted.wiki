@@ -1,3 +1,4 @@
+* Aug 29, 2023 version update - Improve link to required courses (issue #30) Thx @Vozsvarozs
 * May 10, 2023 version update - php8.1
 * Nov 19, 2022 version update - mustache learn path
 * May 30, 2021 version update - fix deleted users (issue #23)
